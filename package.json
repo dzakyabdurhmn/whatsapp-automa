@@ -1,0 +1,23 @@
+{
+  "name": "whatsapp-research-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp bot untuk research produk dengan Baileys",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "bot",
+    "research"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.8",
+    "xlsx": "^0.18.5",
+    "qrcode-terminal": "^0.12.0",
+    "pino": "^8.19.0"
+  }
+}
